@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Nathan Benedict C. Trangia COMP PT</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Baloo+2:wght@700&display=swap" rel="stylesheet">
+
+<style>
+
+/* Reset */
+* { margin:0; padding:0; box-sizing:border-box; font-family:'Arial', sans-serif; }
+html { scroll-behavior: smooth; }
+
+/* Body Background */
+body {
+    background: url('cdb18912-d7b0-46f7-981f-16102f048957.jpg') no-repeat center center fixed;
+    background-size: cover;
+    color: #1a237e;
+    overflow-x: hidden;
+}
+
+/* Floating Animation (ALL Boxes) */
+@keyframes floatBox {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-19px); }
+    100% { transform: translateY(0px); }
+}
+
+/* Decoration Animation */
+@keyframes floatDecor {
+    0% { transform: translateY(0px) rotate(0deg); }
+    50% { transform: translateY(-8px) rotate(20deg); }
+    100% { transform: translateY(0px) rotate(0deg); }
+}
+
+/* Navigation */
+nav {
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    padding:20px;
+    background:white;
+    position: sticky;
+    top:0;
+    z-index:100;
+    box-shadow:0 5px 15px rgba(0,0,0,0.25);
+}
+nav a {
+    text-decoration:none;
+    color:#1a237e;
+    font-weight:600;
+    transition:0.3s;
+}
+nav a:hover { color:#0d144f; }
+
+/* Hero */
+.hero {
+    height:90vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.hero h1,
+.hero p {
+    background:white;
+    padding:20px 40px;
+    border-radius:20px;
+    box-shadow:0 15px 35px rgba(0,0,0,0.3);
+    animation: floatBox 6s ease-in-out infinite;
+    margin-bottom:20px;
+    color:#1a237e;
+}
+
+.hero h1 {
+    font-family:'Sora', sans-serif;
+    font-size:3rem;
+}
+
+.hero button {
+    padding:12px 30px;
+    border:none;
+    border-radius:25px;
+    background:#1a237e;
+    color:white;
+    cursor:pointer;
+    transition:0.3s;
+}
+.hero button:hover { background:#0d144f; }
+
+/* Sections */
+section {
+    padding:60px 20px;
+    text-align:center;
+}
+
+/* Main Content Boxes */
+.box {
+    background:white;
+    padding:35px 30px;
+    border-radius:20px;
+    box-shadow:0 20px 40px rgba(0,0,0,0.3);
+    margin:40px auto;
+    max-width:800px;
+    text-align:left;
+    animation: floatBox 6s ease-in-out infinite;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Decoration Images */
+.decoration {
+    position:absolute;
+    width:50px;
+    opacity:1;
+    animation: floatDecor 5s ease-in-out infinite;
+    pointer-events:none;
+}
+
+.dec1 { top:10px; left:10px; }
+.dec2 { bottom:10px; right:10px; }
+.dec3 { top:50%; left:50%; transform: translate(-50%, -50%); }
+
+/* Section Titles */
+section h2 {
+    font-size:2rem;
+    margin-bottom:20px;
+    color:#1a237e;
+}
+
+/* Text Styling */
+section p,
+section li {
+    font-family:'Baloo 2', cursive;
+    font-weight:bold;
+    line-height:1.6;
+    color:#1a237e;
+}
+
+/* Lists */
+.prep-list {
+    list-style-type:disc;
+    padding-left:40px;
+}
+
+/* Cards */
+.cards {
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:25px;
+    margin-top:30px;
+}
+
+.card {
+    background:white;
+    padding:20px;
+    width:280px;
+    border-radius:20px;
+    box-shadow:0 15px 35px rgba(0,0,0,0.25);
+    animation: floatBox 6s ease-in-out infinite;
+    color:#1a237e;
+    position:relative;
+    overflow:hidden;
+}
+
+.card img {
+    width:100%;
+    border-radius:15px;
+    margin-bottom:15px;
+}
+
+.card h3 {
+    margin-bottom:10px;
+    color:#1a237e;
+}
+
+.card ul {
+    list-style-type:disc;
+    text-align:left;
+    padding-left:20px;
+}
+
+/* Footer */
+footer {
+    background:white;
+    color:#1a237e;
+    padding:25px;
+    text-align:center;
+    box-shadow:0 -5px 20px rgba(0,0,0,0.2);
+}
+
+/* Slide-up Animation */
+.slide-up {
+    opacity:0;
+    transform: translateY(50px);
+    transition: transform 0.8s ease, opacity 0.8s ease;
+}
+.slide-up.visible {
+    opacity:1;
+    transform: translateY(0);
+}
+
+</style>
+</head>
+<body>
+
+<!-- Navigation -->
+<nav>
+    <a href="#home">Home</a>
+    <a href="#prep">Likes & Dislikes</a>
+    <a href="#hobbies">Hobbies</a>
+    <a href="#photos">Friends and Family</a>
+    <a href="#goals">Goals</a>
+</nav>
+
+<!-- Hero -->
+<section class="hero" id="home">
+    <h1 class="slide-up">☆ Learn more about Nathan.>. ☆</h1>
+    <p class="slide-up">Likes, dislikes, friends</p>
+    <button onclick="document.getElementById('prep').scrollIntoView({behavior:'smooth'});">
+        See Likes & Dislikes
+    </button>
+</section>
+
+<!-- Likes & Dislikes -->
+<section id="prep">
+    <div class="box slide-up">
+        <img src="deco-removebg-preview.png" class="decoration dec1">
+        <img src="cats-removebg-preview.png" class="decoration dec2">
+
+        <h2>Likes & Dislikes</h2>
+        <p>There are alot of things that I like and dislike but here are the main ones:</p>
+        <ul class="prep-list">
+            <li>God, not just like but I LOVE GOD.</li>
+            <li>Food, but not raisins.</li>
+            <li>I love playing badminton and volleyball, I also like video games.</li>
+            <li>Nature, I don't go out much, but being in Nature is a feeling that doesn't compare to being in the city.</li>
+            <li>Math, I enjoy doing math and learning anything that involves math.</li>
+        </ul>
+    </div>
+</section>
+
+<!-- Hobbies -->
+<section id="hobbies">
+    <div class="box slide-up">
+        <img src="stars-removebg-preview.png" class="decoration dec1">
+        <img src="disc.jpg" class="decoration dec2">
+        <img src="cat_deco-removebg-preview.png" class="decoration dec3">
+
+        <h2>Hobbies</h2>
+        <p>Here are the things I usually do:</p>
+    </div>
+
+    <div class="cards">
+        <div class="card slide-up">
+            <img src="ukelele.jpg">
+            <h3>Ukelele</h3>
+            <ul>
+                <li>Learning songs</li>
+                <li>Listening to other people play</li>
+                <li>Enjoying the journey of learning it</li>
+            </ul>
+        </div>
+
+        <div class="card slide-up">
+            <img src="boom.jpg">
+            <h3>Working out or playing sports</h3>
+            <ul>
+                <li>I like working out whenever Im at home or in a gym.</li>
+                <li>Whenever Im with my friends and we have a volleyball or badminton equipment, I like playing the sport with them.</li>
+                <li>Whenever I have the opportunity to do a physical activity with friends or family, I wouldn't want to miss it.</li>
+            </ul>
+        </div>
+
+        <div class="card slide-up">
+            <img src="video games.jpg">
+            <h3>Games</h3>
+            <ul>
+                <li>I play video games like valorant, roblox, minecraft, and mobile legends</li>
+                <li>I also like playing games that challenge my critical thinking, decision making, and academic knowledge</li>
+                <li>Sometimes, I like challenging myself to learn to be more patient and calm</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<!-- Friends & Family -->
+<section id="photos">
+    <div class="box slide-up">
+        <img src="gojo-removebg-preview.png" class="decoration dec1">
+        <img src="jjk-removebg-preview.png" class="decoration dec2">
+
+        <h2>Photo Gallery</h2>
+        <p>Some of my favorite pictures of some of my favorite people!:</p>
+    </div>
+
+    <div class="cards">
+        <div class="card slide-up">
+            <img src="friends">
+            <h3>Friends</h3>
+            <p>In the picture are the people that I am so grateful to have in the last section I'll ever be in during my JHS life. I've made so many memories and learnt alot with this people, and I'll cherish the fact that they were the perfect section for me in SPS.</p>
+        </div>
+
+        <div class="card slide-up">
+            <img src="download.jpg">
+            <h3>My family!</h3>
+            <p>In the picture are my amazing parents that I love so much. I have learnt so many important things from them and I am here right now because of them and what they did to give me the life I have. To me, my parents are the 2 people that I would wish for in every other life I could've had.</p>
+        </div>
+
+        <div class="card slide-up">
+            <img src="Jesus Christ.jpg">
+            <h3>My favorite person of all, my Father in Heaven!</h3>
+            <p>God is my master, lord, saviour, and Abba! He is the person I want to follow and serve no matter how cruel the world may be. I am undeserving of his love, yet he gave it to me anyways when he died on the cross for my sins. Why would I NOT LOVE THIS MAN?</p>
+        </div>
+    </div>
+</section>
+
+<!-- Goals -->
+<section id="goals">
+    <div class="box slide-up">
+        <img src="deco-removebg-preview.png" class="decoration dec1">
+        <img src="cats-removebg-preview.png" class="decoration dec2">
+        <img src="Cross-removebg-preview.png" class="decoration dec3">
+
+        <h2>Goals</h2>
+        <ul class="prep-list">
+            <li>Get higher grades in senior highschool and avoid distractions</li>
+            <li>Be healthier physically and mentally</li>
+            <li>Learn more about God and how I should live for him</li>
+            <li>Be more disciplined and faithful in my life with God.</li>
+        </ul>
+    </div>
+</section>
+
+<footer>
+    © 2026 Nathan | My Prom Experience
+</footer>
+
+<script>
+const slideElements = document.querySelectorAll('.slide-up');
+let revealed = false;
+
+function checkSlide() {
+    if (revealed) return;
+    const triggerBottom = window.innerHeight * 0.85;
+    slideElements.forEach(el => {
+        const top = el.getBoundingClientRect().top;
+        if (top < triggerBottom) el.classList.add('visible');
+    });
+    if ([...slideElements].every(el => el.classList.contains('visible'))) revealed = true;
+}
+
+window.addEventListener('scroll', checkSlide);
+window.addEventListener('load', checkSlide);
+</script>
+
+</body>
+</html>
